@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Subtle, modern animations (no Tailwind config required) */
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fade-in {
+  from { opacity: 0 } to { opacity: 1 }
+}
+.animate-fade-in-up { animation: fade-in-up .7s ease-out both; }
+.animate-fade-in    { animation: fade-in .6s ease-out both; }
+
+/* Soft card + glass helpers */
+@layer utilities {
+  .card { @apply bg-white rounded-2xl border border-[#F6EFA6]/60 shadow-sm; }
+  .btn-yellow { @apply inline-flex items-center justify-center rounded-full px-5 py-3 font-semibold text-[#1F2937] bg-[#F5C400] hover:bg-[#e5b700] transition; }
+  .btn-ghost  { @apply inline-flex items-center justify-center rounded-full px-5 py-3 font-semibold border border-slate-300 text-slate-700 hover:bg-white transition; }
+  .halo { box-shadow: 0 0 0 6px rgba(245,196,0,.15) }
+ } 
