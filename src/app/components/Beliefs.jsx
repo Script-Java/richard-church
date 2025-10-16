@@ -89,7 +89,7 @@ const CRENCIAS = [
 
 export default function Beliefs() {
   return (
-    <section className="py-24 bg-gray-50">
+    <section id="beliefs" className="py-24 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
         {/* Header */}
         <div className="mb-6 flex items-center gap-3">

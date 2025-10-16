@@ -6,9 +6,8 @@ import logo from "@/assets/4.png";
 
 const LINKS = [
   { id: "vision", label: "Visión" },
-  { id: "acerca", label: "Acerca" },
   { id: "creencias", label: "Creencias" },
-  { id: "testimonios", label: "Testimonios" },
+  { id: "beliefs", label: "Lo Que Creemos" },
   { id: "contacto", label: "Contacto" },
 ];
 

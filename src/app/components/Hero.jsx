@@ -1,6 +1,6 @@
 "use client";
 import Image from "next/image";
-import heroBg from "@/assets/10.png";
+import heroBg from "@/assets/background.jpg"
 
 export default function Hero() {
   return (
@@ -27,29 +27,14 @@ export default function Hero() {
             </span>
 
             <h1 className="text-4xl max-w-3xl md:text-6xl font-extrabold leading-tight text-white">
-              El Señor es mi roca, mi fortaleza y mi libertador.
+              Cristo Es La Roca Que Abre Caminos
             </h1>
 
             <p className="mt-4 text-lg max-w-2xl text-gray-200">
-              Salmos 18:2 — Cristo es nuestro fundamento. Amamos la Palabra, 
-              buscamos Su Presencia y servimos con compasión.
+              Salmos 18:2 Jehová, roca mía y castillo mío, y mi libertador;Dios mío, fortaleza mía, en él confiaré;Mi escudo, y la fuerza de mi salvación, mi alto refugio.
             </p>
 
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a
-                href="#vision"
-                className="inline-flex items-center justify-center rounded-full bg-[#F5C400] text-black font-semibold px-6 py-3 hover:bg-[#e0b800] transition"
-              >
-                Conócenos
-              </a>
 
-              <a
-                href="#creencias"
-                className="inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold border border-white/30 text-white hover:bg-white/10 transition"
-              >
-                Lo que creemos
-              </a>
-            </div>
           </div>
         </div>
       </div>

@@ -8,9 +8,7 @@ export default function Visions() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
         {/* Section header */}
         <div className="mb-8">
-          <span className="inline-flex items-center gap-2 rounded-full border border-[#F6EFA6] bg-[#F5C400]/10 px-3 py-1 text-sm font-semibold text-slate-800">
-            Fundamento bíblico • Acción • Fe
-          </span>
+
           <div className="mt-4 flex items-center gap-3">
             <span className="h-2.5 w-2.5 rounded-full bg-[#F5C400]" />
             <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900">

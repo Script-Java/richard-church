@@ -19,7 +19,7 @@ export default function Footer() {
             />
           </div>
           <p className="text-sm md:text-base text-slate-400 leading-relaxed max-w-sm">
-            “El Señor es mi roca, mi fortaleza y mi libertador.” <br />
+            “Cristo Es La Roca Que Abre Caminos” <br />
             <span className="text-[#F5C400] font-semibold">Salmo 18:2</span>
           </p>
         </div>
